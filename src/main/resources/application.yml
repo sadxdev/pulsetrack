@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+app:
+  metrics:
+    auto-clear-minutes: 60
